@@ -1,6 +1,83 @@
 /* SharedStake — interaction layer */
 
 document.addEventListener("DOMContentLoaded", () => {
+  // Account creation modal
+  const modalOverlay = document.getElementById("modal-overlay");
+  const modalClose = document.getElementById("modal-close");
+  const signupForm = document.getElementById("signup-form");
+  const typeBtns = document.querySelectorAll(".type-btn");
+  const parentEmailGroup = document.getElementById("parent-email-group");
+
+  function openModal(accountType = "parent") {
+    if (!modalOverlay) return;
+    modalOverlay.classList.add("open");
+    modalOverlay.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+
+    // Set account type
+    typeBtns.forEach((btn) => {
+      btn.classList.toggle("active", btn.dataset.type === accountType);
+    });
+    if (parentEmailGroup) {
+      parentEmailGroup.style.display = accountType === "kid" ? "flex" : "none";
+    }
+  }
+
+  function closeModal() {
+    if (!modalOverlay) return;
+    modalOverlay.classList.remove("open");
+    modalOverlay.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+  }
+
+  // Open modal on data-open-modal clicks
+  document.querySelectorAll("[data-open-modal]").forEach((el) => {
+    el.addEventListener("click", (e) => {
+      e.preventDefault();
+      const type = el.dataset.accountType || "parent";
+      openModal(type);
+    });
+  });
+
+  // Close modal
+  if (modalClose) modalClose.addEventListener("click", closeModal);
+  if (modalOverlay) {
+    modalOverlay.addEventListener("click", (e) => {
+      if (e.target === modalOverlay) closeModal();
+    });
+  }
+
+  // Escape key closes modal
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && modalOverlay && modalOverlay.classList.contains("open")) {
+      closeModal();
+    }
+  });
+
+  // Account type toggle
+  typeBtns.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      typeBtns.forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      const type = btn.dataset.type;
+      if (parentEmailGroup) {
+        parentEmailGroup.style.display = type === "kid" ? "flex" : "none";
+      }
+    });
+  });
+
+  // Form submission
+  if (signupForm) {
+    signupForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const activeType = document.querySelector(".type-btn.active")?.dataset.type || "parent";
+      const name = document.getElementById("name").value;
+      const email = document.getElementById("email").value;
+      alert(`Account created!\n\nName: ${name}\nEmail: ${email}\nType: ${activeType} account\n\n(This is a demo — no real account was created.)`);
+      closeModal();
+      signupForm.reset();
+    });
+  }
   // Mobile navigation toggle
   const navToggle = document.getElementById("nav-toggle");
   const navLinks = document.getElementById("nav-links");

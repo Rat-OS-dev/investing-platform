@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SharedStake · One platform. Two account types. Shared investing.</title>
+  <meta name="description" content="A general investing platform built for families. Parent and Kid accounts, live stocks, portfolios, brokerage integration — not a children&rsquo;s learning center." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="site-header" id="header">
+    <div class="header-inner container">
+      <a href="#" class="logo" aria-label="SharedStake home">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <rect width="24" height="24" x="2" y="2" rx="6" stroke="currentColor" stroke-width="2" />
+          <path d="M8 12h12M8 16h8" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          <circle cx="14" cy="10" r="2" fill="currentColor" />
+        </svg>
+        <span>SharedStake</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#features">Features</a>
+        <a href="#accounts">Accounts</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#mobile">Mobile app</a>
+        <a href="#distinction">Our approach</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#" class="btn btn-outline">Log in</a>
+        <a href="#signup" class="btn btn-primary">Get started</a>
+      </div>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="content">
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="hero-inner container">
+        <div class="hero-copy">
+          <span class="badge">Now live — web platform</span>
+          <h1>One website.<br /><span class="accent">Two account types.</span><br />One shared investing experience.</h1>
+          <p class="hero-lead">
+            A general investing platform built for families. Open Parent and Kid accounts, explore live markets,
+            and build portfolios together. This is not a children&rsquo;s learning center — Parent accounts are full
+            investing accounts, not supervision-only tools.
+          </p>
+          <div class="hero-actions">
+            <a href="#signup" class="btn btn-primary btn-large">Open an account</a>
+            <a href="#features" class="btn btn-outline btn-large">Explore features</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <span class="stat-value">$0</span>
+              <span class="stat-label">minimum to start</span>
+            </div>
+            <div class="stat">
+              <span class="stat-value">2</span>
+              <span class="stat-label">account types</span>
+            </div>
+            <div class="stat">
+              <span class="stat-value">&infin;</span>
+              <span class="stat-label">families welcome</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="dashboard-mock">
+            <div class="mock-header">
+              <div class="mock-dot"></div>
+              <div class="mock-dot"></div>
+              <div class="mock-dot"></div>
+              <span class="mock-title">Portfolio · SharedStake</span>
+            </div>
+            <div class="mock-grid">
+              <div class="mock-card">
+                <div class="mock-line short"></div>
+                <div class="mock-line"></div>
+                <div class="mock-line medium"></div>
+              </div>
+              <div class="mock-card">
+                <div class="mock-line"></div>
+                <div class="mock-line short"></div>
+                <div class="mock-line medium"></div>
+              </div>
+              <div class="mock-card wide">
+                <div class="mock-line"></div>
+                <div class="mock-line"></div>
+                <div class="mock-line short"></div>
+                <div class="mock-line medium"></div>
+              </div>
+            </div>
+            <div class="mock-chart">
+              <svg class="sparkline" width="100%" height="80" viewBox="0 0 200 80" preserveAspectRatio="none">
+                <polyline points="20,60 45,40 70,55 95,30 120,45 145,25 170,40 190,35" fill="none" stroke="var(--accent)" stroke-width="3" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live ticker -->
+    <section class="ticker-section">
+      <div class="ticker-track" id="ticker-track">
+        <div class="ticker-item"><span class="sym">AAPL</span> <span class="price">$229.41</span> <span class="change up">+1.2%</span></div>
+        <div class="ticker-item"><span class="sym">TSLA</span> <span class="price">$248.90</span> <span class="change down">-0.8%</span></div>
+        <div class="ticker-item"><span class="sym">NVDA</span> <span class="price">$875.30</span> <span class="change up">+2.4%</span></div>
+        <div class="ticker-item"><span class="sym">MSFT</span> <span class="price">$415.60</span> <span class="change up">+0.6%</span></div>
+        <div class="ticker-item"><span class="sym">AMZN</span> <span class="price">$185.20</span> <span class="change down">-1.1%</span></div>
+        <div class="ticker-item"><span class="sym">GOOGL</span> <span class="price">$162.80</span> <span class="change up">+0.9%</span></div>
+        <div class="ticker-item"><span class="sym">META</span> <span class="price">$492.50</span> <span class="change up">+1.7%</span></div>
+        <div class="ticker-item"><span class="sym">NFLX</span> <span class="price">$645.10</span> <span class="change down">-0.4%</span></div>
+        <div class="ticker-item"><span class="sym">DIS</span> <span class="price">$108.70</span> <span class="change down">-1.3%</span></div>
+        <div class="ticker-item"><span class="sym">V</span> <span class="price">$278.40</span> <span class="change up">+0.3%</span></div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section" id="features">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-eyebrow">Features</span>
+          <h2 class="section-title">Built for shared investing</h2>
+          <p class="section-desc">Everything you expect from a modern investing platform, designed for two account types.</p>
+        </header>
+
+        <div class="features-grid" id="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="17" y1="5" x2="17" y2="11" /><line x1="7" y1="13" x2="7" y2="19" /><line x1="12" y1="19" x2="12" y2="13" /><line x1="16" y1="21" x2="16" y2="15" /><path d="M3 3l18 18" /></svg>
+            </div>
+            <h3>Live stock information</h3>
+            <p>Real-time quotes and market data so you can make informed decisions, together.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" /><path d="M21 21v-6" /><path d="M21 21h-6" /></svg>
+            </div>
+            <h3>Stock discovery &amp; search</h3>
+            <p>Search thousands of securities, explore by sector, and find investments that fit your goals.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2" /><line x1="8" y1="21" x2="16" y2="21" /><line x1="12" y1="17" x2="12" y2="21" /></svg>
+            </div>
+            <h3>Investment portfolios</h3>
+            <p>Track holdings, performance, and allocation across every account in your family.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z" /><path d="M2 17l10 5 10-5" /><path d="M2 12l10 5 10-5" /></svg>
+            </div>
+            <h3>Brokerage-integrated investing</h3>
+            <p>Connect your brokerage and place trades from the same experience your family uses.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21V5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v16" /><polyline points="16 17 21 12 16 7" /><line x1="10" y1="11" x2="10" y2="17" /><line x1="14" y1="11" x2="14" y2="17" /></svg>
+            </div>
+            <h3>Parent &amp; Kid accounts</h3>
+            <p>Two account types on one platform. Parents and kids each have their own investing experience.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><path d="M23 21v-2a4 4 0 0 0-3-3.87" /><path d="M16 3.13A4 4 0 0 1 20.5 7.13" /></svg>
+            </div>
+            <h3>Family management</h3>
+            <p>Invite family members, link accounts, and manage permissions from one dashboard.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M9.09 9.09A6 6 0 0 1 12 13c0 0 .27-.27.91-1.09M12 13l2.09-2.09M12 13v7" /></svg>
+            </div>
+            <h3>Optional ad-free experience</h3>
+            <p>Upgrade to remove ads across the platform. Investing without distractions.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="1" /><circle cx="19" cy="12" r="1" /><circle cx="5" cy="19" r="1" /><path d="M17 5h4v4" /><path d="M12 17v-5l-4 4" /></svg>
+            </div>
+            <h3>Donations &amp; optional store</h3>
+            <p>Support the platform with donations, or browse the optional store for merch and gift cards.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2" /><line x1="8" y1="21" x2="16" y2="21" /><line x1="12" y1="17" x2="12" y2="21" /></svg>
+            </div>
+            <h3>Future mobile application</h3>
+            <p>Native iOS and Android apps are coming. Invest and manage your family from anywhere.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Accounts -->
+    <section class="section accounts-section" id="accounts">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-eyebrow">Account types</span>
+          <h2 class="section-title">Parent and Kid accounts</h2>
+          <p class="section-desc">Two account types, one shared experience. Each account is a real investing account.</p>
+        </header>
+
+        <div class="account-comparison">
+          <div class="account-card account-parent">
+            <div class="account-badge">Parent account</div>
+            <h3>Parent account</h3>
+            <p>A full investing account — not a supervision-only tool. Parents invest for themselves and can open and manage linked Kid accounts.</p>
+            <ul class="account-features">
+              <li><span class="check">&#10003;</span> Full trading and portfolio access</li>
+              <li><span class="check">&#10003;</span> Open and manage Kid accounts</li>
+              <li><span class="check">&#10003;</span> Family management dashboard</li>
+              <li><span class="check">&#10003;</span> Brokerage integration</li>
+              <li><span class="check">&#10003;</span> Live stocks and search</li>
+            </ul>
+            <a href="#signup" class="btn btn-outline">Open parent account</a>
+          </div>
+
+          <div class="account-card account-kid">
+            <div class="account-badge">Kid account</div>
+            <h3>Kid account</h3>
+            <p>A real investing account for younger investors. Kids can explore stocks, build a portfolio, and learn by investing — not by watching.</p>
+            <ul class="account-features">
+              <li><span class="check">&#10003;</span> Real investing account</li>
+              <li><span class="check">&#10003;</span> Stock discovery and search</li>
+              <li><span class="check">&#10003;</span> Portfolio tracking</li>
+              <li><span class="check">&#10003;</span> Linked to family account</li>
+              <li><span class="check">&#10003;</span> Age-appropriate guardrails</li>
+            </ul>
+            <a href="#signup" class="btn btn-outline">Open kid account</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Distinction -->
+    <section class="section distinction-section" id="distinction">
+      <div class="container">
+        <div class="distinction-card">
+          <h2>The key distinction</h2>
+          <p><strong>SharedStake is a general investing platform with family account functionality.</strong> It is <em>not</em> a children&rsquo;s learning center, and Parent accounts are <strong>not restricted to supervising children</strong>. Parents are investors first — they trade, hold, and manage their own portfolios while optionally bringing their family along.</p>
+          <div class="contrast-grid">
+            <div class="contrast-item">
+              <h4>What this is</h4>
+              <ul>
+                <li>A general investing platform</li>
+                <li>Parent = full investing account</li>
+                <li>Kid = real investing account</li>
+                <li>Brokerage-integrated trading</li>
+                <li>Family accounts, optional</li>
+              </ul>
+            </div>
+            <div class="contrast-item contrast-not">
+              <h4>What this is not</h4>
+              <ul>
+                <li>A children&rsquo;s learning center</li>
+                <li>Parent accounts limited to supervision</li>
+                <li>Kids-only investment app</li>
+                <li>Simulation or paper trading</li>
+                <li>Education-only platform</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section pricing-section" id="pricing">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-eyebrow">Pricing</span>
+          <h2 class="section-title">Simple, transparent pricing</h2>
+          <p class="section-desc">Start investing with no minimum. Optional upgrades for an ad-free experience and store access.</p>
+        </header>
+
+        <div class="pricing-grid">
+          <div class="pricing-card">
+            <h3>Free</h3>
+            <div class="price"><span class="currency">$</span><span class="amount">0</span><span class="period">/mo</span></div>
+            <p>Access to live stocks, search, portfolios, and family accounts.</p>
+            <ul class="pricing-list">
+              <li><span class="check">&#10003;</span> Live stock information</li>
+              <li><span class="check">&#10003;</span> Stock discovery &amp; search</li>
+              <li><span class="check">&#10003;</span> Investment portfolios</li>
+              <li><span class="check">&#10003;</span> Parent &amp; Kid accounts</li>
+              <li><span class="check">&#10003;</span> Family management</li>
+              <li><span class="dash">&#8212;</span> Ad-free experience</li>
+              <li><span class="dash">&#8212;</span> Store access</li>
+            </ul>
+            <a href="#signup" class="btn btn-outline btn-block">Start for free</a>
+          </div>
+
+          <div class="pricing-card pricing-card--featured">
+            <div class="badge">Most popular</div>
+            <h3>Ad-free</h3>
+            <div class="price"><span class="currency">$</span><span class="amount">4</span><span class="period">/mo</span></div>
+            <p>Everything in Free, plus an advertising-free experience across the platform.</p>
+            <ul class="pricing-list">
+              <li><span class="check">&#10003;</span> All Free features</li>
+              <li><span class="check">&#10003;</span> No ads anywhere on the platform</li>
+              <li><span class="check">&#10003;</span> Priority support</li>
+              <li><span class="check">&#10003;</span> Early access to mobile app</li>
+              <li><span class="dash">&#8212;</span> Store access</li>
+            </ul>
+            <a href="#signup" class="btn btn-primary btn-block">Upgrade to ad-free</a>
+          </div>
+
+          <div class="pricing-card">
+            <h3>Supporter</h3>
+            <div class="price"><span class="currency">$</span><span class="amount">9</span><span class="period">/mo</span></div>
+            <p>Ad-free experience plus donations to support platform development and store access.</p>
+            <ul class="pricing-list">
+              <li><span class="check">&#10003;</span> All Ad-free features</li>
+              <li><span class="check">&#10003;</span> Optional store access</li>
+              <li><span class="check">&#10003;</span> Monthly donation to platform</li>
+              <li><span class="check">&#10003;</span> Supporter badge</li>
+              <li><span class="check">&#10003;</span> Store discounts</li>
+            </ul>
+            <a href="#signup" class="btn btn-outline btn-block">Become a supporter</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mobile -->
+    <section class="section mobile-section" id="mobile">
+      <div class="container">
+        <div class="mobile-content">
+          <div class="mobile-copy">
+            <span class="section-eyebrow">Coming soon</span>
+            <h2 class="section-title">Native mobile app</h2>
+            <p>A future iOS and Android application so you can invest and manage your family from anywhere. Web comes first — mobile follows.</p>
+            <a href="#signup" class="btn btn-primary">Get notified at launch</a>
+          </div>
+          <div class="mobile-visual">
+            <div class="phone-mock">
+              <div class="phone-screen">
+                <div class="phone-header">Portfolio</div>
+                <div class="phone-balance">$12,450.00</div>
+                <div class="phone-chart">
+                  <svg width="100%" height="100" viewBox="0 0 200 100" preserveAspectRatio="none">
+                    <polyline points="20,80 50,60 80,70 110,40 140,60 170,50 190,30" fill="none" stroke="var(--accent)" stroke-width="3" />
+                  </svg>
+                </div>
+                <div class="phone-rows">
+                  <div class="phone-row"><span>AAPL</span><span class="pull-right">+$12.40</span></div>
+                  <div class="phone-row"><span>TSLA</span><span class="pull-right">-$8.20</span></div>
+                  <div class="phone-row"><span>NVDA</span><span class="pull-right">+$45.00</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section cta-section" id="signup">
+      <div class="container">
+        <div class="cta-card">
+          <h2>Ready to invest together?</h2>
+          <p>Open a Parent or Kid account in minutes. No minimum to start.</p>
+          <div class="cta-actions">
+            <a href="#" class="btn btn-primary btn-large">Open an account</a>
+            <a href="#features" class="btn btn-outline btn-large">Explore features</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="logo" style="margin-bottom: 1rem;">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <rect width="24" height="24" x="2" y="2" rx="6" stroke="currentColor" stroke-width="2" />
+            <path d="M8 12h12M8 16h8" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            <circle cx="14" cy="10" r="2" fill="currentColor" />
+          </svg>
+          <span>SharedStake</span>
+        </div>
+        <p class="footer-tagline">A general investing platform with family account functionality.</p>
+      </div>
+
+      <div class="footer-links">
+        <div class="footer-link-group">
+          <h4>Platform</h4>
+          <a href="#features">Features</a>
+          <a href="#accounts">Accounts</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#mobile">Mobile app</a>
+        </div>
+        <div class="footer-link-group">
+          <h4>Company</h4>
+          <a href="#distinction">Our approach</a>
+          <a href="#">Donations</a>
+          <a href="#">Store</a>
+          <a href="#">Ad-free upgrade</a>
+        </div>
+        <div class="footer-link-group">
+          <h4>Legal</h4>
+          <a href="#">Terms of service</a>
+          <a href="#">Privacy policy</a>
+          <a href="#">Investment risks</a>
+          <a href="#">Disclosures</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-disclaimer">Investing involves risk, including loss of principal. SharedStake is a marketing name; brokerage services provided by partner institutions. This site is a demonstration and does not constitute investment advice.</p>
+        <p class="footer-copy">&copy; 2026 SharedStake. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
